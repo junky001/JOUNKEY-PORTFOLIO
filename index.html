@@ -4,7 +4,28 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <title>Junky | Personal Portfolio</title>
+    <!-- Primary SEO -->
+    <title>Junky | Web Developer, Graphic Designer & Video Editor</title>
+    <meta name="description" content="Junky — creative web developer, graphic designer and video editor based in Kenya. I build modern websites, graphics and engaging videos.">
+    <meta name="author" content="Junky">
+    <meta name="theme-color" content="#0b0b12">
+    <meta name="robots" content="index, follow">
+    <link rel="canonical" href="https://junky001.github.io/JOUNKEY-PORTFOLIO/">
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230b0b12'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' font-family='Arial, sans-serif' font-weight='800' font-size='34' fill='%23a855f7'%3EJ%3C/text%3E%3C/svg%3E">
+
+    <!-- Open Graph / Social Preview -->
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Junky | Creative Developer & Designer">
+    <meta property="og:description" content="Web development, graphic design and video editing.">
+    <meta property="og:url" content="https://junky001.github.io/JOUNKEY-PORTFOLIO/">
+    <meta property="og:image" content="https://junky001.github.io/JOUNKEY-PORTFOLIO/images/preview.png">
+
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Junky | Creative Developer & Designer">
+    <meta name="twitter:description" content="Web development, graphic design and video editing.">
 
     <!-- CSS connection -->
     <link rel="stylesheet" href="style.css">
@@ -12,21 +33,24 @@
 
 <body>
 
+    <!-- Skip link -->
+    <a href="#home" class="skip-link">Skip to content</a>
+
     <!-- Navigation Bar -->
     <header>
-        <nav class="navbar">
-            <a href="images/logo.jpeg" class="logo">JUNKY<span>.</span></a>
+        <nav class="navbar" aria-label="Main navigation">
+            <a href="#home" class="logo">JUNKY<span>.</span></a>
 
-            <ul class="nav-links">
-                <li><a href="#home">Home</a></li>
-                <li><a href="#about">About</a></li>
-                <li><a href="#skills">Skills</a></li>
-                <li><a href="#projects">Projects</a></li>
-                <li><a href="#services">Services</a></li>
-                <li><a href="#contact">Contact</a></li>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#home" class="nav-link active">Home</a></li>
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#skills" class="nav-link">Skills</a></li>
+                <li><a href="#projects" class="nav-link">Projects</a></li>
+                <li><a href="#services" class="nav-link">Services</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
             </ul>
 
-            <button class="menu-btn" id="menuBtn">
+            <button class="menu-btn" id="menuBtn" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="navLinks">
                 ☰
             </button>
         </nav>
@@ -39,601 +63,605 @@
             <div class="hero-content">
                 <p class="welcome">WELCOME TO MY PORTFOLIO</p>
 
-            <h1>
-                Hi, I'm <span>Junky</span>
-            </h1>
+                <h1>
+                    Hi, I'm <span>Junky</span>
+                </h1>
 
-             <h2>
-             <span id="typing-text"></span>
-             <span class="cursor">|</span>
-             </h2>
+                <h2>
+                    <span id="typing-text"></span>
+                    <span class="cursor" aria-hidden="true">|</span>
+                </h2>
 
-            <p class="description">
-                I create digital experiences through coding,
-                graphic design and video editing.
-                I turn creative ideas into reality.
-            </p>
+                <p class="description">
+                    I create digital experiences through coding,
+                    graphic design and video editing.
+                    I turn creative ideas into reality.
+                </p>
 
-            <div class="hero-buttons">
-                <a href="#projects" class="btn">View My Work</a>
-                <a href="#contact" class="btn secondary">
-                    Contact Me
-                </a>
+                <div class="hero-buttons">
+                    <a href="#projects" class="btn">View My Work</a>
+                    <a href="#contact" class="btn secondary">Contact Me</a>
+                </div>
+            </div>
+
+            <div class="hero-image">
+                <img src="images/profile-1.png" alt="Junky - Creative Developer and Designer" loading="eager" decoding="async">
             </div>
         </div>
-         <div class="hero-image">
-               <img src="images/profile1.jpeg" alt="My Photo">
-             </div>
 
     </section>
 
 
-<!-- ABOUT SECTION -->
+    <!-- ABOUT SECTION -->
+    <section id="about" class="about reveal">
+        <div class="about-container">
 
-<section id="about" class="about">
+            <div class="about-image">
+                <img src="images/about-me.jpeg" alt="Junky - Creative Designer" loading="lazy" decoding="async">
+            </div>
 
-    <div class="about-container">
+            <div class="about-content">
+                <p class="section-label">GET TO KNOW ME</p>
+                <h2>About <span>Me</span></h2>
+                <h3>Creative Designer & Future Developer</h3>
 
-        <!-- Profile Image -->
-        <div class="about-image">
-            <img src="images/about-me.jpeg"
-                 alt="Junky - Creative Designer">
+                <p>
+                    Hello! I'm Junky, a passionate student,
+                    graphic designer, video editor and aspiring
+                    web developer. I enjoy combining creativity
+                    and technology to develop beautiful digital
+                    experiences. My goal is to transform ideas
+                    into meaningful digital solutions while
+                    continuously learning and improving my skills.
+                </p>
+
+                <div class="about-buttons">
+                    <a href="#contact" class="btn">Hire Me</a>
+                    <a href="cv.pdf" class="btn secondary" download>Download CV</a>
+                </div>
+            </div>
+
         </div>
+    </section>
 
-        <!-- About Content -->
-        <div class="about-content">
 
-            <p class="section-label">GET TO KNOW ME</p>
+    <!-- SKILLS SECTION -->
+    <section id="skills" class="skills reveal">
+        <div class="skills-container">
 
-            <h2>About <span>Me</span></h2>
-
-            <h3>Creative Designer & Future Developer</h3>
-
-            <p>
-                Hello! I'm Junky, a passionate student,
-                graphic designer, video editor and aspiring
-                web developer.
-
-                I enjoy combining creativity and technology
-                to develop beautiful digital experiences.
-
-                My goal is to transform ideas into meaningful
-                digital solutions while continuously learning
-                and improving my skills.
+            <p class="section-label">WHAT I CAN DO</p>
+            <h2>My <span>Skills</span></h2>
+            <p class="skills-intro">
+                Here are some of the technical and creative
+                skills I am developing and working with.
             </p>
 
-            <div class="about-buttons">
+            <div class="skills-grid">
 
-                <a href="#contact" class="btn">
-                    Hire Me
-                </a>
+                <div class="skill-card reveal-card">
+                    <h3>HTML</h3>
+                    <p>Web Structure</p>
+                    <div class="skill-progress">
+                        <div class="skill-progress-fill" data-level="70"></div>
+                    </div>
+                </div>
 
-                <a href="cv.pdf" class="btn secondary"
-                   download>
-                    Download CV
-                </a>
+                <div class="skill-card reveal-card">
+                    <h3>CSS</h3>
+                    <p>Web Styling</p>
+                    <div class="skill-progress">
+                        <div class="skill-progress-fill" data-level="65"></div>
+                    </div>
+                </div>
 
+                <div class="skill-card reveal-card">
+                    <h3>JavaScript</h3>
+                    <p>Web Functionality</p>
+                    <div class="skill-progress">
+                        <div class="skill-progress-fill" data-level="35"></div>
+                    </div>
+                </div>
+
+                <div class="skill-card reveal-card">
+                    <h3>Graphic Design</h3>
+                    <p>Creative Design</p>
+                    <div class="skill-progress">
+                        <div class="skill-progress-fill" data-level="80"></div>
+                    </div>
+                </div>
+
+                <div class="skill-card reveal-card">
+                    <h3>Video Editing</h3>
+                    <p>Video Production</p>
+                    <div class="skill-progress">
+                        <div class="skill-progress-fill" data-level="75"></div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+
+    <!-- TECHNOLOGIES & CREATIVE TOOLS SECTION -->
+    <section id="technologies" class="technologies reveal">
+        <div class="technologies-container">
+
+            <p class="section-label">MY DIGITAL TOOLKIT</p>
+            <h2>Technologies & <span>Creative Tools</span></h2>
+            <p class="technologies-intro">
+                The technologies and applications I use
+                to bring ideas to life.
+            </p>
+
+            <!-- PROGRAMMING TECHNOLOGIES -->
+            <div class="tool-category">
+                <h3>Programming Technologies</h3>
+
+                <div class="marquee">
+                    <div class="marquee-track left">
+
+                        <!-- GROUP 1 -->
+                        <div class="tool-group">
+                            <div class="tool-item">
+                                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" alt="HTML5" loading="lazy">
+                                <p>HTML5</p>
+                            </div>
+                            <div class="tool-item">
+                                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" alt="CSS3" loading="lazy">
+                                <p>CSS3</p>
+                            </div>
+                            <div class="tool-item">
+                                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" alt="JavaScript" loading="lazy">
+                                <p>JavaScript</p>
+                            </div>
+                            <div class="tool-item">
+                                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" alt="Python" loading="lazy">
+                                <p>Python</p>
+                            </div>
+                            <div class="tool-item">
+                                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/php/php-original.svg" alt="PHP" loading="lazy">
+                                <p>PHP</p>
+                            </div>
+                            <div class="tool-item">
+                                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" alt="MySQL" loading="lazy">
+                                <p>MySQL</p>
+                            </div>
+                            <div class="tool-item">
+                                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" alt="VS Code" loading="lazy">
+                                <p>VS Code</p>
+                            </div>
+                            <div class="tool-item">
+                                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" alt="Git" loading="lazy">
+                                <p>Git</p>
+                            </div>
+                            <div class="tool-item">
+                                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" alt="GitHub" loading="lazy">
+                                <p>GitHub</p>
+                            </div>
+                            <div class="tool-item">
+                                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" alt="React" loading="lazy">
+                                <p>React</p>
+                            </div>
+                            <div class="tool-item">
+                                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/firebase/firebase-plain.svg" alt="Firebase" loading="lazy">
+                                <p>Firebase</p>
+                            </div>
+                            <div class="tool-item">
+                                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" alt="Node.js" loading="lazy">
+                                <p>Node.js</p>
+                            </div>
+                        </div>
+
+                        <!-- GROUP 2 (duplicate, aria-hidden) -->
+                        <div class="tool-group" aria-hidden="true">
+                            <div class="tool-item">
+                                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" alt="">
+                                <p>HTML5</p>
+                            </div>
+                            <div class="tool-item">
+                                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" alt="">
+                                <p>CSS3</p>
+                            </div>
+                            <div class="tool-item">
+                                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" alt="">
+                                <p>JavaScript</p>
+                            </div>
+                            <div class="tool-item">
+                                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" alt="">
+                                <p>Python</p>
+                            </div>
+                            <div class="tool-item">
+                                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/php/php-original.svg" alt="">
+                                <p>PHP</p>
+                            </div>
+                            <div class="tool-item">
+                                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" alt="">
+                                <p>MySQL</p>
+                            </div>
+                            <div class="tool-item">
+                                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" alt="">
+                                <p>VS Code</p>
+                            </div>
+                            <div class="tool-item">
+                                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" alt="">
+                                <p>Git</p>
+                            </div>
+                            <div class="tool-item">
+                                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" alt="">
+                                <p>GitHub</p>
+                            </div>
+                            <div class="tool-item">
+                                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" alt="">
+                                <p>React</p>
+                            </div>
+                            <div class="tool-item">
+                                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/firebase/firebase-plain.svg" alt="">
+                                <p>Firebase</p>
+                            </div>
+                            <div class="tool-item">
+                                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" alt="">
+                                <p>Node.js</p>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+
+            <!-- GRAPHIC DESIGN & VIDEO EDITING APPS -->
+            <div class="tool-category">
+                <h3>Graphic Design &amp; Video Editing</h3>
+
+                <div class="marquee">
+                    <div class="marquee-track right">
+
+                        <!-- GROUP 1 -->
+                        <div class="tool-group">
+                            <div class="tool-item">
+                                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/photoshop/photoshop-plain.svg" alt="Photoshop" loading="lazy">
+                                <p>Photoshop</p>
+                            </div>
+                            <div class="tool-item">
+                                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/illustrator/illustrator-plain.svg" alt="Illustrator" loading="lazy">
+                                <p>Illustrator</p>
+                            </div>
+                            <div class="tool-item">
+                                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/canva/canva-original.svg" alt="Canva" loading="lazy">
+                                <p>Canva</p>
+                            </div>
+                            <div class="tool-item">
+                                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/premierepro/premierepro-plain.svg" alt="Premiere Pro" loading="lazy">
+                                <p>Premiere Pro</p>
+                            </div>
+                            <div class="tool-item">
+                                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/aftereffects/aftereffects-plain.svg" alt="After Effects" loading="lazy">
+                                <p>After Effects</p>
+                            </div>
+                            <div class="tool-item">
+                                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/figma/figma-original.svg" alt="Figma" loading="lazy">
+                                <p>Figma</p>
+                            </div>
+                            <div class="tool-item">
+                                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/blender/blender-original.svg" alt="Blender" loading="lazy">
+                                <p>Blender</p>
+                            </div>
+                            <div class="tool-item">
+                                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/capcut/capcut-original.svg" alt="CapCut" loading="lazy" onerror="this.onerror=null;this.src='https://cdn.jsdelivr.net/gh/devicons/devicon/icons/ffmpeg/ffmpeg-original.svg'">
+                                <p>CapCut</p>
+                            </div>
+                            <div class="tool-item">
+                                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/lightroom/lightroom-original.svg" alt="Lightroom" loading="lazy" onerror="this.onerror=null;this.src='https://cdn.jsdelivr.net/gh/devicons/devicon/icons/photoshop/photoshop-plain.svg'">
+                                <p>Lightroom</p>
+                            </div>
+                            <div class="tool-item">
+                                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/davinciresolve/davinciresolve-original.svg" alt="DaVinci Resolve" loading="lazy" onerror="this.onerror=null;this.src='https://cdn.jsdelivr.net/gh/devicons/devicon/icons/blender/blender-original.svg'">
+                                <p>DaVinci Resolve</p>
+                            </div>
+                        </div>
+
+                        <!-- GROUP 2 (duplicate, aria-hidden) -->
+                        <div class="tool-group" aria-hidden="true">
+                            <div class="tool-item">
+                                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/photoshop/photoshop-plain.svg" alt="">
+                                <p>Photoshop</p>
+                            </div>
+                            <div class="tool-item">
+                                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/illustrator/illustrator-plain.svg" alt="">
+                                <p>Illustrator</p>
+                            </div>
+                            <div class="tool-item">
+                                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/canva/canva-original.svg" alt="">
+                                <p>Canva</p>
+                            </div>
+                            <div class="tool-item">
+                                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/premierepro/premierepro-plain.svg" alt="">
+                                <p>Premiere Pro</p>
+                            </div>
+                            <div class="tool-item">
+                                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/aftereffects/aftereffects-plain.svg" alt="">
+                                <p>After Effects</p>
+                            </div>
+                            <div class="tool-item">
+                                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/figma/figma-original.svg" alt="">
+                                <p>Figma</p>
+                            </div>
+                            <div class="tool-item">
+                                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/blender/blender-original.svg" alt="">
+                                <p>Blender</p>
+                            </div>
+                            <div class="tool-item">
+                                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/capcut/capcut-original.svg" alt="" onerror="this.onerror=null;this.src='https://cdn.jsdelivr.net/gh/devicons/devicon/icons/ffmpeg/ffmpeg-original.svg'">
+                                <p>CapCut</p>
+                            </div>
+                            <div class="tool-item">
+                                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/lightroom/lightroom-original.svg" alt="" onerror="this.onerror=null;this.src='https://cdn.jsdelivr.net/gh/devicons/devicon/icons/photoshop/photoshop-plain.svg'">
+                                <p>Lightroom</p>
+                            </div>
+                            <div class="tool-item">
+                                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/davinciresolve/davinciresolve-original.svg" alt="" onerror="this.onerror=null;this.src='https://cdn.jsdelivr.net/gh/devicons/devicon/icons/blender/blender-original.svg'">
+                                <p>DaVinci Resolve</p>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
             </div>
 
         </div>
-
-    </div>
-
-</section>
+    </section>
 
 
-<!-- SKILLS SECTION -->
+    <!-- PROJECTS SECTION -->
+    <section id="projects" class="projects reveal">
+        <div class="projects-container">
 
-<section id="skills" class="skills">
+            <p class="section-label">MY RECENT WORK</p>
+            <h2>My <span>Projects</span></h2>
+            <p class="projects-intro">
+                A collection of my creative and technical work.
+            </p>
 
-    <div class="skills-container">
+            <div class="projects-grid">
 
-        <p class="section-label">WHAT I CAN DO</p>
+                <div class="project-card reveal-card">
+                    <div class="project-image">
+                        <img src="images/project1.png" alt="Web development project" loading="lazy" decoding="async">
+                    </div>
+                    <div class="project-info">
+                        <h3>Web Development</h3>
+                        <p>
+                            Creating modern and responsive
+                            websites using HTML, CSS and JavaScript.
+                        </p>
+                        <span class="project-category">HTML | CSS | JavaScript</span>
 
-        <h2>My <span>Skills</span></h2>
-
-        <p class="skills-intro">
-            Here are some of the technical and creative
-            skills I am developing and working with.
-        </p>
-
-        <div class="skills-grid">
-
-            <div class="skill-card">
-                <h3>HTML</h3>
-                <p>Web Structure</p>
-                <div class="skill-progress">
-                    <div class="skill-progress-fill" data-level="70"></div>
-                </div>
-            </div>
-
-            <div class="skill-card">
-                <h3>CSS</h3>
-                <p>Web Styling</p>
-                <div class="skill-progress">
-                    <div class="skill-progress-fill" data-level="65"></div>
-                </div>
-            </div>
-
-            <div class="skill-card">
-                <h3>JavaScript</h3>
-                <p>Web Functionality</p>
-                <div class="skill-progress">
-                    <div class="skill-progress-fill" data-level="35"></div>
-                </div>
-            </div>
-
-            <div class="skill-card">
-                <h3>Graphic Design</h3>
-                <p>Creative Design</p>
-                <div class="skill-progress">
-                    <div class="skill-progress-fill" data-level="80"></div>
-                </div>
-            </div>
-
-            <div class="skill-card">
-                <h3>Video Editing</h3>
-                <p>Video Production</p>
-                <div class="skill-progress">
-                    <div class="skill-progress-fill" data-level="75"></div>
-                </div>
-            </div>
-
-        </div>
-
-    </div>
-
-</section>
-
-
-<!-- TECHNOLOGIES & CREATIVE TOOLS SECTION -->
-
-<section id="technologies" class="technologies">
-
-    <div class="technologies-container">
-
-        <p class="section-label">MY DIGITAL TOOLKIT</p>
-
-        <h2>Technologies & <span>Creative Tools</span></h2>
-
-        <p class="technologies-intro">
-            The technologies and applications I use
-            to bring ideas to life.
-        </p>
-
-        <!-- PROGRAMMING TECHNOLOGIES -->
-
-        <div class="tool-category">
-            <h3>Programming Technologies</h3>
-
-            <div class="marquee">
-                <div class="marquee-track left">
-
-                    <!-- GROUP 1 -->
-                    <div class="tool-group">
-                        <div class="tool-item">
-                            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" alt="HTML5">
-                            <p>HTML5</p>
-                        </div>
-                        <div class="tool-item">
-                            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" alt="CSS3">
-                            <p>CSS3</p>
-                        </div>
-                        <div class="tool-item">
-                            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" alt="JavaScript">
-                            <p>JavaScript</p>
-                        </div>
-                        <div class="tool-item">
-                            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" alt="Python">
-                            <p>Python</p>
-                        </div>
-                        <div class="tool-item">
-                            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/php/php-original.svg" alt="PHP">
-                            <p>PHP</p>
-                        </div>
-                        <div class="tool-item">
-                            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" alt="MySQL">
-                            <p>MySQL</p>
-                        </div>
-                        <div class="tool-item">
-                            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" alt="VS Code">
-                            <p>VS Code</p>
-                        </div>
-                        <div class="tool-item">
-                            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" alt="Git">
-                            <p>Git</p>
-                        </div>
-                        <div class="tool-item">
-                            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" alt="GitHub">
-                            <p>GitHub</p>
-                        </div>
-                        <div class="tool-item">
-                            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" alt="React">
-                            <p>React</p>
-                        </div>
-                        <div class="tool-item">
-                            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/firebase/firebase-plain.svg" alt="Firebase">
-                            <p>Firebase</p>
-                        </div>
-                        <div class="tool-item">
-                            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" alt="Node.js">
-                            <p>Node.js</p>
+                        <div class="project-links">
+                            <a href="https://github.com/junky001" target="_blank" rel="noopener" class="project-link">Live Demo ↗</a>
+                            <a href="https://github.com/junky001" target="_blank" rel="noopener" class="project-link">GitHub ↗</a>
                         </div>
                     </div>
+                </div>
 
-                    <!-- GROUP 2 (exact duplicate, aria-hidden) -->
-                    <div class="tool-group" aria-hidden="true">
-                        <div class="tool-item">
-                            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" alt="">
-                            <p>HTML5</p>
-                        </div>
-                        <div class="tool-item">
-                            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" alt="">
-                            <p>CSS3</p>
-                        </div>
-                        <div class="tool-item">
-                            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" alt="">
-                            <p>JavaScript</p>
-                        </div>
-                        <div class="tool-item">
-                            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" alt="">
-                            <p>Python</p>
-                        </div>
-                        <div class="tool-item">
-                            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/php/php-original.svg" alt="">
-                            <p>PHP</p>
-                        </div>
-                        <div class="tool-item">
-                            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" alt="">
-                            <p>MySQL</p>
-                        </div>
-                        <div class="tool-item">
-                            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" alt="">
-                            <p>VS Code</p>
-                        </div>
-                        <div class="tool-item">
-                            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" alt="">
-                            <p>Git</p>
-                        </div>
-                        <div class="tool-item">
-                            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" alt="">
-                            <p>GitHub</p>
-                        </div>
-                        <div class="tool-item">
-                            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" alt="">
-                            <p>React</p>
-                        </div>
-                        <div class="tool-item">
-                            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/firebase/firebase-plain.svg" alt="">
-                            <p>Firebase</p>
-                        </div>
-                        <div class="tool-item">
-                            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" alt="">
-                            <p>Node.js</p>
+                <div class="project-card reveal-card">
+                    <div class="project-image">
+                        <img src="images/project2.png" alt="Graphic design project" loading="lazy" decoding="async">
+                    </div>
+                    <div class="project-info">
+                        <h3>Graphic Design</h3>
+                        <p>
+                            Designing creative posters,
+                            branding materials and digital graphics.
+                        </p>
+                        <span class="project-category">Graphic Design</span>
+
+                        <div class="project-links">
+                            <a href="#" target="_blank" rel="noopener" class="project-link">View Project ↗</a>
                         </div>
                     </div>
-
                 </div>
+
+                <div class="project-card reveal-card">
+                    <div class="project-image">
+                        <img src="images/project3.png" alt="Video editing project" loading="lazy" decoding="async">
+                    </div>
+                    <div class="project-info">
+                        <h3>Video Editing</h3>
+                        <p>
+                            Producing engaging videos with
+                            professional editing techniques.
+                        </p>
+                        <span class="project-category">Video Production</span>
+
+                        <div class="project-links">
+                            <a href="#" target="_blank" rel="noopener" class="project-link">Watch Video ↗</a>
+                        </div>
+                    </div>
+                </div>
+
             </div>
         </div>
-
-        <!-- GRAPHIC DESIGN & VIDEO EDITING APPS -->
-
-        <div class="tool-category">
-            <h3>Graphic Design &amp; Video Editing</h3>
-
-            <div class="marquee">
-                <div class="marquee-track right">
-
-                    <!-- GROUP 1 -->
-                    <div class="tool-group">
-                        <div class="tool-item">
-                            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/photoshop/photoshop-plain.svg" alt="Photoshop">
-                            <p>Photoshop</p>
-                        </div>
-                        <div class="tool-item">
-                            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/illustrator/illustrator-plain.svg" alt="Illustrator">
-                            <p>Illustrator</p>
-                        </div>
-                        <div class="tool-item">
-                            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/canva/canva-original.svg" alt="Canva">
-                            <p>Canva</p>
-                        </div>
-                        <div class="tool-item">
-                            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/premierepro/premierepro-plain.svg" alt="Premiere Pro">
-                            <p>Premiere Pro</p>
-                        </div>
-                        <div class="tool-item">
-                            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/aftereffects/aftereffects-plain.svg" alt="After Effects">
-                            <p>After Effects</p>
-                        </div>
-                        <div class="tool-item">
-                            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/figma/figma-original.svg" alt="Figma">
-                            <p>Figma</p>
-                        </div>
-                        <div class="tool-item">
-                            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/blender/blender-original.svg" alt="Blender">
-                            <p>Blender</p>
-                        </div>
-                        <div class="tool-item">
-                            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/capcut/capcut-original.svg" alt="CapCut" onerror="this.src='https://cdn.jsdelivr.net/gh/devicons/devicon/icons/ffmpeg/ffmpeg-original.svg'">
-                            <p>CapCut</p>
-                        </div>
-                        <div class="tool-item">
-                            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/lightroom/lightroom-original.svg" alt="Lightroom" onerror="this.src='https://cdn.jsdelivr.net/gh/devicons/devicon/icons/photoshop/photoshop-plain.svg'">
-                            <p>Lightroom</p>
-                        </div>
-                        <div class="tool-item">
-                            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/davinciresolve/davinciresolve-original.svg" alt="DaVinci Resolve" onerror="this.src='https://cdn.jsdelivr.net/gh/devicons/devicon/icons/blender/blender-original.svg'">
-                            <p>DaVinci Resolve</p>
-                        </div>
-                    </div>
-
-                    <!-- GROUP 2 (exact duplicate, aria-hidden) -->
-                    <div class="tool-group" aria-hidden="true">
-                        <div class="tool-item">
-                            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/photoshop/photoshop-plain.svg" alt="">
-                            <p>Photoshop</p>
-                        </div>
-                        <div class="tool-item">
-                            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/illustrator/illustrator-plain.svg" alt="">
-                            <p>Illustrator</p>
-                        </div>
-                        <div class="tool-item">
-                            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/canva/canva-original.svg" alt="">
-                            <p>Canva</p>
-                        </div>
-                        <div class="tool-item">
-                            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/premierepro/premierepro-plain.svg" alt="">
-                            <p>Premiere Pro</p>
-                        </div>
-                        <div class="tool-item">
-                            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/aftereffects/aftereffects-plain.svg" alt="">
-                            <p>After Effects</p>
-                        </div>
-                        <div class="tool-item">
-                            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/figma/figma-original.svg" alt="">
-                            <p>Figma</p>
-                        </div>
-                        <div class="tool-item">
-                            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/blender/blender-original.svg" alt="">
-                            <p>Blender</p>
-                        </div>
-                        <div class="tool-item">
-                            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/capcut/capcut-original.svg" alt="" onerror="this.src='https://cdn.jsdelivr.net/gh/devicons/devicon/icons/ffmpeg/ffmpeg-original.svg'">
-                            <p>CapCut</p>
-                        </div>
-                        <div class="tool-item">
-                            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/lightroom/lightroom-original.svg" alt="" onerror="this.src='https://cdn.jsdelivr.net/gh/devicons/devicon/icons/photoshop/photoshop-plain.svg'">
-                            <p>Lightroom</p>
-                        </div>
-                        <div class="tool-item">
-                            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/davinciresolve/davinciresolve-original.svg" alt="" onerror="this.src='https://cdn.jsdelivr.net/gh/devicons/devicon/icons/blender/blender-original.svg'">
-                            <p>DaVinci Resolve</p>
-                        </div>
-                    </div>
-
-                </div>
-            </div>
-        </div>
-
-    </div>
-
-</section>
+    </section>
 
 
-<!-- PROJECTS SECTION -->
+    <!-- SERVICES SECTION -->
+    <section id="services" class="services reveal">
+        <div class="services-container">
 
-<section id="projects" class="projects">
+            <p class="section-label">WHAT I OFFER</p>
+            <h2>My <span>Services</span></h2>
+            <p class="services-intro">
+                I offer creative and technical solutions
+                to help individuals and businesses build
+                their digital presence.
+            </p>
 
-    <div class="projects-container">
+            <div class="services-grid">
 
-        <p class="section-label">MY RECENT WORK</p>
-
-        <h2>My <span>Projects</span></h2>
-
-        <p class="projects-intro">
-            A collection of my creative and technical work.
-        </p>
-
-        <div class="projects-grid">
-
-            <div class="project-card">
-                <div class="project-image">
-                    <img src="images/project1.png" alt="Web development project">
-                </div>
-                <div class="project-info">
+                <div class="service-card reveal-card">
+                    <div class="service-icon">💻</div>
                     <h3>Web Development</h3>
                     <p>
-                        Creating modern and responsive
-                        websites using HTML, CSS and JavaScript.
+                        Building responsive, modern and
+                        user-friendly websites using
+                        HTML, CSS and JavaScript.
                     </p>
-                    <span class="project-category">HTML | CSS | JavaScript</span>
+                    <a href="#contact" class="service-link">Get Started →</a>
                 </div>
-            </div>
 
-            <div class="project-card">
-                <div class="project-image">
-                    <img src="images/project2.png" alt="Graphic design project">
-                </div>
-                <div class="project-info">
+                <div class="service-card reveal-card">
+                    <div class="service-icon">🎨</div>
                     <h3>Graphic Design</h3>
                     <p>
-                        Designing creative posters,
-                        branding materials and digital graphics.
+                        Creating attractive posters,
+                        branding materials, social media
+                        graphics and visual content.
                     </p>
-                    <span class="project-category">Graphic Design</span>
+                    <a href="#contact" class="service-link">Get Started →</a>
                 </div>
-            </div>
 
-            <div class="project-card">
-                <div class="project-image">
-                    <img src="images/project3.png" alt="Video editing project">
-                </div>
-                <div class="project-info">
+                <div class="service-card reveal-card">
+                    <div class="service-icon">🎬</div>
                     <h3>Video Editing</h3>
                     <p>
-                        Producing engaging videos with
-                        professional editing techniques.
+                        Editing engaging videos,
+                        promotional content, reels
+                        and social media videos.
                     </p>
-                    <span class="project-category">Video Production</span>
+                    <a href="#contact" class="service-link">Get Started →</a>
                 </div>
+
+            </div>
+        </div>
+    </section>
+
+
+    <!-- CONTACT SECTION -->
+    <section id="contact" class="contact reveal">
+        <div class="contact-container">
+
+            <p class="section-label">LET'S CONNECT</p>
+            <h2>Get In <span>Touch</span></h2>
+            <p class="contact-intro">
+                Have a project in mind or want to work together?
+                Send me a message. I'd love to hear from you.
+            </p>
+
+            <div class="contact-content">
+
+                <div class="contact-info">
+                    <div class="contact-heading">
+                        <span class="contact-icon">✉</span>
+                        <span>CONTACT INFORMATION</span>
+                    </div>
+
+                    <h3>Let's talk about your project</h3>
+
+                    <p>
+                        I'm open to creative collaborations,
+                        freelance projects and new opportunities.
+                    </p>
+
+                    <div class="contact-detail">
+                        <strong>Email</strong>
+                        <p><a href="mailto:olangjounkey1@gmail.com" class="contact-link">olangjounkey1@gmail.com</a></p>
+                    </div>
+
+                    <div class="contact-detail">
+                        <strong>Location</strong>
+                        <p>Kenya</p>
+                    </div>
+
+                    <div class="contact-detail">
+                        <strong>Availability</strong>
+                        <p>Open to opportunities</p>
+                    </div>
+
+                    <!-- INLINE SVG SOCIAL LINKS (guaranteed to load) -->
+                    <div class="social-links" aria-label="Social media links">
+
+    <a href="https://github.com/junky001" target="_blank" rel="noopener" class="social-link" aria-label="GitHub">
+        <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true">
+            <path d="M12 .5C5.65.5.5 5.65.5 12a11.5 11.5 0 0 0 7.86 10.92c.58.1.79-.25.79-.56v-2c-3.2.7-3.88-1.37-3.88-1.37-.53-1.34-1.29-1.7-1.29-1.7-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.2 1.77 1.2 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.55-.29-5.23-1.28-5.23-5.68 0-1.25.45-2.28 1.19-3.08-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.18 1.18a11.1 11.1 0 0 1 5.79 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.8 1.19 1.83 1.19 3.08 0 4.41-2.69 5.38-5.25 5.67.41.35.78 1.05.78 2.12v3.14c0 .31.21.67.8.56A11.5 11.5 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5Z"/>
+        </svg>
+    </a>
+
+    <a href="https://www.linkedin.com/in/YOUR-PROFILE-ID/" target="_blank" rel="noopener" class="social-link" aria-label="LinkedIn">
+        <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true">
+            <path d="M4.98 3.5C4.98 4.88 3.87 6 2.5 6S0 4.88 0 3.5 1.12 1 2.5 1 4.98 2.12 4.98 3.5ZM.22 8h4.56v14H.22V8Zm7.44 0h4.37v1.91h.06c.61-1.16 2.1-2.38 4.32-2.38 4.62 0 5.47 3.04 5.47 6.99V22h-4.56v-6.63c0-1.58-.03-3.61-2.2-3.61-2.2 0-2.54 1.72-2.54 3.49V22H7.66V8Z"/>
+        </svg>
+    </a>
+
+    <a href="https://wa.me/254740919279" target="_blank" rel="noopener" class="social-link" aria-label="WhatsApp">
+        <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true">
+            <path d="M20.52 3.48A11.86 11.86 0 0 0 12.05 0C5.46 0 .1 5.36.1 11.95c0 2.1.55 4.15 1.6 5.96L0 24l6.24-1.63a11.93 11.93 0 0 0 5.8 1.48h.01c6.59 0 11.95-5.36 11.95-11.95 0-3.19-1.24-6.19-3.48-8.42ZM12.05 21.8a9.9 9.9 0 0 1-5.05-1.38l-.36-.21-3.7.97.99-3.61-.24-.37a9.86 9.86 0 0 1-1.51-5.25c0-5.47 4.45-9.92 9.92-9.92 2.65 0 5.14 1.03 7.01 2.91a9.85 9.85 0 0 1 2.9 7.02c0 5.47-4.45 9.92-9.96 9.92Zm5.44-7.43c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.65.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.49-1.76-1.66-2.06-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.07-.15-.67-1.61-.92-2.2-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48s1.07 2.88 1.22 3.08c.15.2 2.1 3.2 5.08 4.49.71.31 1.26.49 1.69.63.71.23 1.35.2 1.86.12.57-.09 1.76-.72 2.01-1.41.25-.7.25-1.29.17-1.41-.07-.12-.27-.2-.57-.35Z"/>
+        </svg>
+    </a>
+
+    <a href="https://www.instagram.com/introvert_junky?lqvp=MTc3MHl6emFsYXZheQ==" target="_blank" rel="noopener" class="social-link" aria-label="Instagram">
+        <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true">
+            <path d="M12 2.16c3.2 0 3.58.01 4.85.07 1.17.05 1.8.25 2.23.42.56.22.96.48 1.38.9.42.42.68.82.9 1.38.17.42.37 1.06.42 2.23.06 1.27.07 1.65.07 4.85s-.01 3.58-.07 4.85c-.05 1.17-.25 1.8-.42 2.23-.22.56-.48.96-.9 1.38-.42.42-.82.68-1.38.9-.42.17-1.06.37-2.23.42-1.27.06-1.65.07-4.85.07s-3.58-.01-4.85-.07c-1.17-.05-1.8-.25-2.23-.42-.56-.22-.96-.48-1.38-.9-.42-.42-.68-.82-.9-1.38-.17-.42-.37-1.06-.42-2.23C2.17 15.58 2.16 15.2 2.16 12s.01-3.58.07-4.85c.05-1.17.25-1.8.42-2.23.22-.56.48-.96.9-1.38.42-.42.82-.68 1.38-.9.42-.17 1.06-.37 2.23-.42C8.42 2.17 8.8 2.16 12 2.16Zm0-2.16C8.74 0 8.33.01 7.05.07 5.78.13 4.9.35 4.14.65c-.79.31-1.46.72-2.13 1.39A5.9 5.9 0 0 0 .62 4.17C.32 4.93.1 5.81.04 7.08 0 8.36 0 8.77 0 12.03s.01 3.67.07 4.95c.06 1.27.28 2.15.58 2.91.31.79.72 1.46 1.39 2.13a5.9 5.9 0 0 0 2.13 1.39c.76.3 1.64.52 2.91.58 1.28.06 1.69.07 4.95.07s3.67-.01 4.95-.07c1.27-.06 2.15-.28 2.91-.58a5.9 5.9 0 0 0 2.13-1.39 5.9 5.9 0 0 0 1.39-2.13c.3-.76.52-1.64.58-2.91.06-1.28.07-1.69.07-4.95s-.01-3.67-.07-4.95c-.06-1.27-.28-2.15-.58-2.91a5.9 5.9 0 0 0-1.39-2.13A5.9 5.9 0 0 0 19.92.65c-.76-.3-1.64-.52-2.91-.58C15.73.01 15.32 0 12.06 0Zm0 5.84a6.16 6.16 0 1 0 0 12.32 6.16 6.16 0 0 0 0-12.32Zm0 10.16a4 4 0 1 1 0-8 4 4 0 0 1 0 8Zm6.4-10.41a1.44 1.44 0 1 1-2.88 0 1.44 1.44 0 0 1 2.88 0Z"/>
+        </svg>
+    </a>
+
+    <a href="https://x.com/kijanaU2921" target="_blank" rel="noopener" class="social-link" aria-label="X / Twitter">
+        <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true">
+            <path d="M18.9 2H22l-6.77 7.74L23.2 22h-6.23l-4.88-6.38L6.5 22H3.38l7.24-8.28L1.2 2h6.39l4.41 5.83L18.9 2Zm-1.09 18.13h1.73L7.08 3.77H5.22l12.59 16.36Z"/>
+        </svg>
+    </a>
+
+</div>
+
+                </div>
+
+                <form id="contactForm" class="contact-form" action="https://formspree.io/f/mbgoeooz" method="POST">
+                    <div class="form-heading">
+                        <h3>Send Me a Message</h3>
+                        <p>Let's create something amazing together.</p>
+                    </div>
+
+                    <input type="text" name="_gotcha" style="display:none" tabindex="-1" autocomplete="off">
+
+                    <div class="form-group">
+                        <label for="name">Your Name</label>
+                        <input type="text" id="name" name="name" placeholder="Enter your name" required autocomplete="name">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="email">Your Email</label>
+                        <input type="email" id="email" name="email" placeholder="Enter your email" required autocomplete="email">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="subject">Subject</label>
+                        <input type="text" id="subject" name="subject" placeholder="Project enquiry" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="message">Your Message</label>
+                        <textarea id="message" name="message" rows="5" placeholder="Write your message..." required></textarea>
+                    </div>
+
+                    <button type="submit" class="btn" id="submitBtn">Send Message</button>
+
+                    <p id="formStatus" role="status" aria-live="polite"></p>
+                </form>
+
             </div>
 
         </div>
-
-    </div>
-
-</section>
-
-
-<!-- SERVICES SECTION -->
-
-<section id="services" class="services">
-
-    <div class="services-container">
-
-        <p class="section-label">WHAT I OFFER</p>
-
-        <h2>My <span>Services</span></h2>
-
-        <p class="services-intro">
-            I offer creative and technical solutions
-            to help individuals and businesses build
-            their digital presence.
-        </p>
-
-        <div class="services-grid">
-
-            <div class="service-card">
-                <div class="service-icon">💻</div>
-                <h3>Web Development</h3>
-                <p>
-                    Building responsive, modern and
-                    user-friendly websites using
-                    HTML, CSS and JavaScript.
-                </p>
-                <a href="#contact" class="service-link">Get Started →</a>
-            </div>
-
-            <div class="service-card">
-                <div class="service-icon">🎨</div>
-                <h3>Graphic Design</h3>
-                <p>
-                    Creating attractive posters,
-                    branding materials, social media
-                    graphics and visual content.
-                </p>
-                <a href="#contact" class="service-link">Get Started →</a>
-            </div>
-
-            <div class="service-card">
-                <div class="service-icon">🎬</div>
-                <h3>Video Editing</h3>
-                <p>
-                    Editing engaging videos,
-                    promotional content, reels
-                    and social media videos.
-                </p>
-                <a href="#contact" class="service-link">Get Started →</a>
-            </div>
-
-        </div>
-
-    </div>
-
-</section>
-
-
-<!-- CONTACT SECTION -->
-
-<section id="contact" class="contact">
-
-    <div class="contact-container">
-
-        <p class="section-label">LET'S CONNECT</p>
-
-        <h2>Get In <span>Touch</span></h2>
-
-        <p class="contact-intro">
-            Have a project in mind or want to work together?
-            Send me a message. I'd love to hear from you.
-        </p>
-
-        <div class="contact-content">
-
-            <div class="contact-info">
-                <div class="contact-heading">
-                    <span class="contact-icon">✉</span>
-                    <span>CONTACT INFORMATION</span>
-                </div>
-
-                <h3>Let's talk about your project</h3>
-
-                <p>
-                    I'm open to creative collaborations,
-                    freelance projects and new opportunities.
-                </p>
-
-                <div class="contact-detail">
-                    <strong>Email</strong>
-                    <p>olangjounkey1@gmail.com</p>
-                </div>
-
-                <div class="contact-detail">
-                    <strong>Location</strong>
-                    <p>Kenya</p>
-                </div>
-
-                <div class="contact-detail">
-                    <strong>Availability</strong>
-                    <p>Open to opportunities</p>
-                </div>
-
-            </div>
-
-            <form id="contactForm" class="contact-form" action="https://formspree.io/f/mbgoeooz" method="POST">
-                <div class="form-heading">
-                    <h3>Send Me a Message</h3>
-                    <p>Let's create something amazing together.</p>
-                </div>
-
-                <div class="form-group">
-                    <label for="name">Your Name</label>
-                    <input type="text" id="name" name="name" placeholder="Enter your name" required>
-                </div>
-
-                <div class="form-group">
-                    <label for="email">Your Email</label>
-                    <input type="email" id="email" name="email" placeholder="Enter your email" required>
-                </div>
-
-                <div class="form-group">
-                    <label for="subject">Subject</label>
-                    <input type="text" id="subject" name="subject" placeholder="Project enquiry" required>
-                </div>
-
-                <div class="form-group">
-                    <label for="message">Your Message</label>
-                    <textarea id="message" name="message" rows="5" placeholder="Write your message..." required></textarea>
-                </div>
-
-                <button type="submit" class="btn">Send Message</button>
-
-                <p id="formStatus" role="status"></p>
-            </form>
-
-        </div>
-
-    </div>
-
-</section>
+    </section>
 
 
     <!-- Footer -->
     <footer>
         <p>&copy; 2026 Junky. All Rights Reserved.</p>
     </footer>
+
+    <!-- Back-to-Top button -->
+    <button id="backToTop" class="back-to-top" aria-label="Back to top" title="Back to top">
+        ↑
+    </button>
 
     <!-- JavaScript connection -->
     <script src="script.js"></script>
